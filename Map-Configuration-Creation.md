@@ -152,6 +152,7 @@ Each section will be listed as a subsection when needed, and represents the nest
         - Example Usage:
           ```json
           "GasCans": {
+              "Count": 8,
               "Spawnpoints": {
                   "1": {
                       "pos": [0, 0, 0],

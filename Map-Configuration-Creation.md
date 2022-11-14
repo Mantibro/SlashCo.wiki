@@ -1,5 +1,5 @@
 # Preface
-This serves as the documentation for all valid fields within a SlashCo config file for any map. All fields should be assumed to be required unless explicitly stated otherwise. If you attempt to load into a map and it kicks you back to the spawn room map, please check your console, where any errors with your config will be printed. All map configs should be placed in `lua/slashco/configs/maps` as `.lua` files.
+This serves as the documentation for all valid fields within a SlashCo config file for any map. All fields should be assumed to be required unless explicitly stated otherwise. If you attempt to load into a map and it kicks you back to the spawn room map, please check your console, where any errors with your config will be printed. All map configs should be placed in `lua/slashco/configs/maps` as `.lua` files, either in gmod's lua folder or as a filesystem addon in the addons folder. These should be compatible as workshop items as well, if you choose to upload them.
 
 ***
 

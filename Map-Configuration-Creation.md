@@ -1,5 +1,5 @@
 # Preface
-This serves as the documentation for all valid fields within a SlashCo config file for any map. All fields should be assumed to be required unless explicitly stated otherwise. If you attempt to load into a map and it kicks you back to the spawn room map, please check your console, where any errors with your config will be printed.
+This serves as the documentation for all valid fields within a SlashCo config file for any map. All fields should be assumed to be required unless explicitly stated otherwise. If you attempt to load into a map and it kicks you back to the spawn room map, please check your console, where any errors with your config will be printed. All map configs should be placed in `lua/slashco/configs/maps` as `.lua` files.
 
 ***
 

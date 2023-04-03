@@ -5,12 +5,12 @@ This serves as the documentation for all valid fields within a SlashCo config fi
 
 # Starting A Map In Debug Mode
 After you have created your config file it is advised to load it in debug mode to ensure all positions and angles are correct for each entry. You can do this by following these steps:
-1. Load the slashco lobby map in the SlashCo gamemode
+1. Load the sc_lobby map in the SlashCo gamemode
 2. Execute `slashco_debug_datatest_makedummy`. This will make a dummy SQL database so that the map will not kick you back to the lobby upon loading in.
 3. Execute `changelevel` to the map you wish to test for
-4. Once you have loaded in, execute `slashco_debug_run_curconfig`
+4. Once you have loaded in, execute `debug_config`
 
-This will spawn every item in every available spot so you can visually confirm that nothing has gone wrong and that there are no duplicate spawns or physics "funnies".
+This will spawn every item in every available spot so you can visually confirm that nothing has gone wrong and that there are no duplicate spawns or physics "funnies". As a Spectator you can left click on a spawned entity to print its Spawnpoint ID in chat.
 
 ***
 

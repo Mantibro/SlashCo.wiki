@@ -25,6 +25,24 @@ Each section will be listed as a subsection when needed, and represents the nest
 }
 ```
 <br>
+- Manifest
+    - 
+```json
+"Manifest": {
+		"Name": "Example",
+		"Author": "Author of the Map",
+		"Default": true,
+		"Size": 1,
+		"MinimumPlayers": 1,
+		"Levels": {
+			"1": 0,
+                        "2": 250
+		}
+	},
+```
+
+</br>
+
 
 - Spawnpoints
     - 

@@ -53,7 +53,7 @@ Each section will be listed as a subsection when needed, and represents the nest
 set to 1.
 
 - **Size**
-        - An integer value ranging from 1 to 4, which affects gameplay elements such as extra Fuel Can spawns, and certain slasher powers.
+        - An `integer` value ranging from 1 to 4, which affects gameplay elements such as extra Fuel Can spawns, and certain slasher powers.
 
 - **MinimumPlayers**
         - The minimum amount of Survivors required for the map to be randomly selected (Map Guarantee will bypass this).

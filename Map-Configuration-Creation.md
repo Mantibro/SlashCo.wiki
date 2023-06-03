@@ -25,8 +25,9 @@ Each section will be listed as a subsection when needed, and represents the nest
 }
 ```
 <br>
+
 - Manifest
-    - 
+
 ```json
 "Manifest": {
 		"Name": "Example",
@@ -38,11 +39,10 @@ Each section will be listed as a subsection when needed, and represents the nest
 			"1": 0,
                         "2": 250
 		}
-	},
+	}
 ```
 
-</br>
-
+<br>
 
 - Spawnpoints
     - 

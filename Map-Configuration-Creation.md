@@ -26,7 +26,7 @@ Each section will be listed as a subsection when needed, and represents the nest
 ```
 <br>
 
-- Manifest
+- ## Manifest
 
 ```json
 "Manifest": {
@@ -60,6 +60,9 @@ set to 1.
 
 - **Levels**
         - A list of Z coordinate values which will be used for calculating random, but accessible positions around the map. They should be roughly 50-100 units above a walkable floor, or higher if you wish to account for terrain displacement. You will need multiple of them if, for example, your map has underground areas.
+
+![](https://i.imgur.com/oIEAo64.png)
+
 <br>
 
 - Spawnpoints

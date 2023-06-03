@@ -42,6 +42,24 @@ Each section will be listed as a subsection when needed, and represents the nest
 	}
 ```
 
+- **Name**
+        - The display name of your map.
+
+- **Author**
+        - Name of the map's author.
+
+- **Default**
+        - If set to `false`, the map will only be playable with the command `slashco_map_default` 
+set to 1.
+
+- **Size**
+        - An integer value ranging from 1 to 4, which affects gameplay elements such as extra Fuel Can spawns, and certain slasher powers.
+
+- **MinimumPlayers**
+        - The minimum amount of Survivors required for the map to be randomly selected (Map Guarantee will bypass this).
+
+- **Levels**
+        - A list of Z coordinate values which will be used for calculating random, but accessible positions around the map. They should be roughly 50-100 units above a walkable floor, or higher if you wish to account for terrain displacement. You will need multiple of them if, for example, your map has underground areas.
 <br>
 
 - Spawnpoints

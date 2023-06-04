@@ -161,7 +161,7 @@ _Setting Levels incorrectly may cause the game to crash due to infinite loops._
     - **IntroLocation**
         - This contains a position vector, `pos`, and an angle vector, `ang`, that determines where the helicopter lands to drop off the survivors. This should be nearby the survivor spawnpoints defined earlier to maintain continuity.
     - **StartLocation**
-        - This contains a position vector, `pos`, that determines where the helicopter spawns upon the map loading, for the intro cutscene. Should be in the sky and near the border of the map, if possible.
+        - This contains a position vector, `pos`, that determines where the helicopter flies to and from at the beginning and end of a round, before promply despawning. Should be in the sky and near the border of the map, if possible.
     - **Spawnpoints**
         - This contains ordered sub-tables containing a position vector, `pos`, and an angle vector, `ang`, that determines where the helicopter can appear at the end of a game when the survivors need to escape. Should be easily accessible and in an area that makes sense for a helicopter to land.
     - Example Usage for the `Helicopter` table from `sc_hospital`:

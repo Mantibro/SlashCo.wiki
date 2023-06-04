@@ -63,6 +63,9 @@ set to 1.
 
 ![](https://i.imgur.com/oIEAo64.png)
 
+**WARNING!** <br>
+_Setting Levels incorrectly may cause the game to crash due to infinite loops._
+
 <br>
 
 - Spawnpoints

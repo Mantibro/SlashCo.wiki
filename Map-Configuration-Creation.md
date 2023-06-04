@@ -59,7 +59,10 @@ set to 1.
         - The minimum amount of Survivors required for the map to be randomly selected (Map Guarantee will bypass this).
 
 - **Levels**
-        - A list of Z coordinate values which will be used for calculating random, but accessible positions around the map. They should be roughly 50-100 units above a walkable floor, or higher if you wish to account for terrain displacement. You will need multiple of them if, for example, your map has underground areas. It should be a level with as little out of bounds space as you can find.
+        - A list of Z coordinate values which will be used for calculating random, but accessible positions around the map. They should be roughly 50-100 units above a walkable floor, or higher if you wish to account for terrain displacement. Setting them too high may result in players or entities appearing on rooftops if your map has those.
+<br>
+
+You will need multiple of them if, for example, your map has underground areas. It should be a level with as little out of bounds space as you can find.
 
 ![](https://i.imgur.com/oIEAo64.png)
 

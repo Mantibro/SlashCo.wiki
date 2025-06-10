@@ -1,4 +1,4 @@
-### This is a list of required parts for a properly-functioning SlashCo map. Please read the [guide](https://github.com/Mantibro/SlashCo/wiki/Map-Creation-Guide-(Updated)) if you are just starting out.
+This is a list of required parts for a properly-functioning SlashCo map. Please read the [guide](https://github.com/Mantibro/SlashCo/wiki/Map-Creation-Guide-(Updated)) if you are just starting out.
 
 ***
 

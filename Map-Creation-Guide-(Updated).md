@@ -80,6 +80,8 @@ Configurations of all entities are explained in the object properties (double cl
 
 ![](https://i.imgur.com/iBWC0ju.png)
 
+- **One last thing:** The gamemode uses textured brushes to figure out the size of your map. Ensure your map has textured (not nodraw) brushes at least somewhere. Preferably, have textured brushes on either side of the map so the gamemode can determine the map size more accurately.
+
 # Ready to test
 When your map is done and compiled, you can test it in-game with the SlashCo gamemode on singleplayer. Make sure everything works fine and don't forget to make a nav-mesh for your map (no, your map can't work without a nav file, SlashCo uses the navmesh for many things like male07 npcs or random spawn/teleport positions).
 

@@ -93,8 +93,6 @@ Once everything is done you need to create a configuration file for the map so s
     "Manifest": {
         "Name": "Monday Night Raw",
         "Author": "Leuonard",
-        "Default": true,
-        "Size": 4, 
         "MinimumPlayers": 1
     }
 }
@@ -103,10 +101,6 @@ Once everything is done you need to create a configuration file for the map so s
 **Name** - The display name of your map.
 
 **Author** - Name of the map's author.
-
-**Default** - If set to false, the map will only be playable with the command slashco_map_default set to 1.
-
-**Size** - A value ranging from 1 to 4, which affects gameplay elements such as extra Gas Cans spawns, and certain slasher powers. (2 for mid-size maps, 4 for **huge** maps)
 
 **MinimumPlayers** - The minimum amount of Survivors required for the map to be randomly selected (Map Guarantee will bypass this).
 

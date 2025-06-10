@@ -2,7 +2,7 @@ This is a list of required parts for a properly-functioning SlashCo map. Please 
 
 ***
 
-* Import [slashco.fgd](https://github.com/Mantibro/SlashCo/blob/a0044f331a149eac12294b958df76fa448927f42/gamemodes/slashco/slashco.fgd) into Hammer++
+* Import [slashco.fgd](https://github.com/Mantibro/SlashCo/blob/a0044f331a149eac12294b958df76fa448927f42/gamemodes/slashco/slashco.fgd) into Hammer
 * Create at least one info_player_start entity, preferably multiple
 * Create at least 32 of each of these types of entities:
   * info_sc_employee

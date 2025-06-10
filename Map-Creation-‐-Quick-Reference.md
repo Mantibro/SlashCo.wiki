@@ -14,7 +14,7 @@ This is a list of required parts for a properly-functioning SlashCo map. Please 
 * Create exactly one info_sc_helicopter_intro entity for the beginning of the round
 * Create exactly one info_sc_helicopter_start entity for the beginning and end of the round (helicopter spawns and despawns here)
 * Create at least 1 info_sc_helicopter entity for survivor escape locations
-* Create at least 6 info_sc_generator entities for generators to spawn
+* Create at least 8 info_sc_generator entities for generators to spawn
 * Create at least 1 info_sc_battery *per* info_sc_generator placed, make sure to link the battery spawns to their respective generator spawns
 * Ensure your map has textured (not nodraw) brushes at least somewhere
   * Preferably, have textured brushes on either side of the map so the gamemode can determine the map size more accurately
